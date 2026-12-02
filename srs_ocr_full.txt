@@ -1,0 +1,136 @@
+﻿
+
+
+==================== page_01_img_0_Im1.jpg ====================
+
+Find in SRS... Sie. O matches Töle of ConW'.b • Project Stock Stnx:ture Dependenoes and Database Configrün Entity Models Repositoæs Sewee Layer Controller Layer S€o-jrty ImpbmentaDon xc.epmn Handing Oata Transfer (DTOs) utility Chsses BPI En@ojnt5 • • Frontend Component Specifications Frontend Setvtce Configurations (Axos API) Frontend Store Configurabons (Redux Tookl) Oomo user Interfacg End of Documentatton Project Overview Tnc systcvn orchestrates camcai siccp pattern analysis. bomctnc data capture, and tnlervenbon pian rnanagptnent rutgvety It provides St'iJCtural etitty ponts lor slee;i sessjon lifecycle control, real tme bomctrc reading ingostton. automated neuro-scoro generabone And IT')1etveniton "t{üklknvs Thc system cnforccs ro$2 based access control dynamicalh/ allocatr,g distinct applicaton Nil URO COACH SEARCH SC:ENIISI SYSTEM innomntty. Aii interactions strztly utilzc a stateless fitor topology exeeutps thQ Fi.S',iSö I prevent unsuthorued and navve'y ci;njcaT upestes safoéy. Technology Stack Save Changes pushed to Git successfully!
+
+
+==================== page_02_img_0_Im3.jpg ====================
+
+100% safdy. Fra-ngvtork: Bcx»t Java Version: Java 17+ - Buid Toot t&ven Frontend: React Databoe: MySQL ORM: Data JPA Security- Spmg Security Password Encodü-jg: BCrypt - Charts Rechans Project Structure Backend malr, 2.3 v v coe Save st Saved : Find in SRS... O matches
+
+
+==================== page_03_img_0_Im4.jpg ====================
+
+cecepbco Save Last Saved :
+
+
+==================== page_04_img_0_Im5.jpg ====================
+
+trontenn r.uhlkr mocks omponents v Ce layout + Navbat.j•ax v plut PianFotrn.jsx Planl-ist.pc v D reading ReadngVorrn-pe v D researdl RexKYdiHLi)Jsx D sesaon Sesionl-icp ErrorHander#x C; serviæs authSevice.js readogServÉ,QF resurchSerw:e.js
+
+
+==================== page_05_img_0_Im6.jpg ====================
+
+ettn session Sessiongorm.j5X ScssionUistosx loqircßx i serviæs apus aufhService,F plsnSerøejs readingServÉe.F r; teseardbServv-ejs sesionSemcejs v stcxe authSbce.js plnSitoe.F Ljs
+
+
+==================== page_06_img_0_Im7.jpg ====================
+
+Starter Web Bmt Starter Data JPA Boot Starter Seajrty - Driver MT Gjetå) Ræt Rmner DOM Tookit Re«harts - Tesmg Library Jest DOM Axos - sotagger (Open API) Database Configcraüon - URL: wPublicKoyRctrieval=true' - usernarne• root Password. (configured In appijcetion-properties) -- JPA OOL Alto: croato - D Biect org-hlbernatedjalectb.tySQLDziect EntiW Models User (Table: •accounts ) r iclds• id (Long), omali (String) (Strsng) f1JiNamo (Stnng)i doma;nRcJo actrve?an:, iullNamo SLEEP SYSTCt.l_Æib.llU save Last Saved :
+
+
+==================== page_07_img_0_Im8.jpg ====================
+
+Password: in ap#atlon.propertæs) JPA DOL Mo: Dialed org.hlbernate.dialed. EndV Models User (Tebfe,• •accounts) fields (Long), emai (String), passwordHash (Strng), fullNUno (Stnnq), domainRolo (Dome"! ernøn). regtstra(jonDate (L«AOateTme), sessions actrvePisqs Vahdatron erthatl passwordHasl) @NotUlonk, fuliName @Notdlank- DomatnR01e enum values. SLEEP_PATIENT, NEURO_COACH, RESEARCH_SCIENTIST. Relatonshjps: -@OnoTd1any(mappodOy = "pationt", cascade = CascadcTypc REMOVE) sossions -@OneToMany(mappedBy = "patient", cascade = CascadeType.PERSlST) -> actvePians SleepSession (Table: •sleep_sessions) ficids: id (Long). pationt (Uscr@ManyToOnc). starTimo (LocalDatoTtmo), ondTmo (LocatDatcTune), sessjonStatus (SesstonStatus enum), dewceld (Sting), readings scoro (NcuroScoro)
+
+
+==================== page_08_img_0_Im9.jpg ====================
+
+Vahdatjorv dgvjceld @NotBEank, patient@JonCoiumn(namg "parpnt_xf, raise) Sessms:at values RECORDING, PROCESSING, ANALYZED, Rclatonshjpsj -@ManyToOj»e(fe(ch = FetchType.LAZY) -> patient = nsession". = CascadoTypoALL) -> rcadings -@OneToOne(mappedBy *session". cascade CascadeType Al L) -> Smre BioReading (Table: bio—readings') Fjeldst id (Long}, session (SLopScssjon hoarRato (Intogor), respjra110nRate (Inleger), sp02 (00019), tecordedAt Va{idation- sessjon = 'isessjon_idn, nullabic = false) Relatonshjps, • FcichTypof-AZY,i @Jsonlgnore session NeuroScore (Table: -neuro_scoreS) f-lelds "Nd (Long). sess:vn (S!eepSesslDB i.lnletoer;. dccpStcepPcrccntagc (Double), (Doublc), anomalyDctcctcd (booican) Valdetlf.J) sessüli = ' Session n J : 'Oise. quat,tylfidex Rclatznzt-jtpe-' InterventionPlan {Table: "intervention_pianso i'-'i Save iSt Saved :
+
+
+==================== page_09_img_0_Im10.jpg ====================
+
+Find in SRS... 0 matches Rebt"bhps: - = LAZY) @JsonOue > sessm (TOW. prtnary d«nain entry. It be annotatgi with ard must have at )east 4 dedared frens beyond the IO. rehbonshQ fed must 15,e gonyToOne 'Mth = fabe). FOIds: (Loog), pateN (User (User@MenyToOne), planN«ne (Strng), nstnx±onSet = "TEXT")), sActive (boolean), status (&nStatus enum), creat«1At (LocalDateTne) Vabdatjon- pbnNanne @NotBlank, instructionSet @bhtBlank, "patient_xr, nullable = false), = nullable = felse)- P'ønStatus PENDING, ACCEPTED, REJECTED. Relatmships,• = FetchType LAZY) patient (with @JoinCoiumn nullable false) FetchType LAZY) Coach (With nullöble taSe) Repositories All repositones must be interfaces extending JpaRepostory<Entlty, Long>. UserRepository - •Oøtionalet-iser> findßCmail(Stnno email)' Save Last Saved : 47 secs ago Check Verify Fina!
+
+
+==================== page_10_img_0_Im11.jpg ====================
+
+Find in SRS.e. O matches pabent)- - fndByPatmti meOesc(Long patiendd)' fnBySessionStøtus(5eepSessiongessonStøtts statusy BioReadingRepooitory - - frtdBySe55ionldOrder8yRecoröedAtA5c(Long sessionld)- The InterventionPlanRepository is the primary tt must be an nterfaoe extending JpdReposttory<lnterventjonman, LoV- It must at least one custom method v,fiose name starts with 'findBy• and at least one method annotated with @Query find8yPatjentAndlsActiveTrue(User ' coach)' - findByPatjentldAndlsActrveTrue(Lop.g patientld)' '@QueryCSELECT p FROM InterventionP1an p WHERE p. isActivo = true") L findA11ActtvePlans()' NeuroScoreRepository - findBySessjon1d(Long sesstonld)' Service Layer AuthService - "AuthResøonse regster(RegtsteeRequest — Encodes passwtild With BCrypt„ validates email uniqueness. creates user, generates JWT token, returns AuthResponse. 'AuthResponse login(AuthRequest request)' -2 Validates BCt-ypt hash via AuthenticationManager, generates JWT token. retums AuthResponse wyth idy token, email, and role. Session Service 'SiecpScssion stanScssion(Usor patient, Stnng dovioold)'- Croatos a now sosson vath RECORDING status. •void add3ioRoading(Long sessionld. BjoRcading roading/ — Valdates session is perststs Save Last Saved : 47 secs ago Check Verify I Final Submit
+
+
+==================== page_11_img_0_Im12.jpg ====================
+
+Question 100% SRS Find in SRS... 0 matches - sessionld)' — Sets endTime, transitions to PROCESSING, trogecs AnatytpcelSecvice proæssSessionData(), transitions to ANALYZED. -void n, String deviceld)' Updates deviceld on existing session. - getSessonsFocPatient(Long patientbdY — Returns sessions ordered by startürne descending. - gctRcadingsForSessjon(Long Rotums roadings ordered by reco:decAt ascending. öActoSossion(Long idi Throws ResourceNotFoundExæption if not found, dcoccc•s Coaching Service - - InterventionPlan createPlan(Long coadlld, Long patentld, Stmg planNarne, Stnng instructionSety — Validates coach has NEURO_COACH role via userReposttory.find8yld, creates plan With PENDING status, and calls planReposd0fY save(pian) to perststv getActivePlansForPatient(Long patentld)• — Returns active plans via find3yPatientldAndlsActiveTrue , - •InterventionPlan 'd, String planName, Stnng instructtonSet)t — l)pdaies plan name and instruction -ten - •void bd. InterventonPlanPianStBtus statusy Iderttpotent transition: only updates if current status is null or PENDING. - •void deletePlan(Long —Venfies existence vaa existsByld throws il ResourceNotFoundExceptx-tn d [else, then calls planneposrtogydeletebyld(ld). Analytical Service -void processScssåonOata(SZcpSession session. readings)- Calculates NeuroScore -Quaidy Index formula" '100 - abs(60 - avgl leattRate) clamped to [0 1001 Anomaly detection. tryggers rf Sp02 < 90 or HeartRate > 100 or HeertRate < 40. ResearchService Save ast Saved : 7 secs ago Check Verify Final Submit
+
+
+==================== page_12_img_0_Im13.jpg ====================
+
+E Question 100% User Details : SRS Find in SRS... Course Details : 0 matches Caeates Qualiy Iridex formula: 100 - Ös(60 - avgHeartRate) to (O. 1 OOJ- Anomaw detection tnggers < 90 or HeartRBte > 100 or HefftRate < 40. Object> ata()' Rcttrns totatSess•onsAnayzed. averageQjautytndex (0-100 scale). totaLAnomabesOetected, quaMyDtstnbubon categonzed as Excellent Good FU (>=50), Poor (<50). C ontroiter Layer ,tro'fers leverage @RestContr00er JSON serialization. AJI responses wth fields: 51Ecess message (Stmg), data (T) AuthContro[ter (lapilauth) POST ;epCautWregtstcr —- (PUBLIC) Returns Mcssagc. "User registered successfuny" POST /api/auth'logtn --- (PUBLIC) Rctums Message "User logged In SessionControiier (lapljsessions) - POSI iepüsessjons:stdft Accepts Long potentld, @RequestPa' urn Stnng dcwccid Rctums AplRcsponsc<SlccpScsstony, POST f,ld; A--vcts F. Save Saved :
+
+
+==================== page_13_img_0_Im14.jpg ====================
+
+- POST — Acæpts @PathVanabie Long id, @RoquastBody BOReadtng readng Message. adOed0 - POST — Retuns wyth ANALYZED - GE ; Retums - GET --- Retums - PUI or hasRoteCSLEEP_PATlENTT). Message: 'Sesston sucæssfulty - OLLETE or Message: -Sessjon deleted successfully " CoachingControIIer (tapi/coaching) - POST —@PreAuthonze("hasRoECNEURO_COACHF)- Accepts @RoquestParam Lorg coachld @RoqucstParam Long pabentid, @RmoostPararn Stnng planName, @ValKf @ReqijestBody Stung tnstruc00nSet Returns Klessage. 'Plan created" - GET iapücoachlng/plans'patjont'(pabcntld) — Rotums - PUT Japicoachangplans;lld) —-@PreAuthonzeChasRoIoCNCURO_COAChC)") Acccpts Strtno planNnrne @Valid @RequestHoCy Str InstructionSet Returns Llessage "InterventonPlan upda•ed successful?y" PATCH japitcoachlng plans, {idystatos -— Accopts @RoquostParam IntervenuonPlanPlenStatus biatus Returns Message. "Plan status updatod" — URO COACH') ot - IL)EI VI \ ha5RoleCADN1ttV)"). Returns Message- "IntervenbonPlan deleted succossfu(ty " AnalytjcalControl(er (lapilanalysis) ResearchControiier (lapijresearch) Fl Save ast Saved :
+
+
+==================== page_14_img_0_Im15.jpg ====================
+
+PVResponse4nterventMAan>- Qian - GET — Returns - PUT IapyooachgÜplans/Od) — eChasRobCNEtRO_COACF-rn @ReqtmtParun plenNæne, @Vabd @RequestBody Strng nstructonSet Returns •IrnervenbonPian updated st-ræssfufV - PATCH lapucoæhng/pWWOdYstatus Accepts @RøquestParam IntervenUonPian-PianStatus status Returns Message_ r.tatus upd3t-od" L F E lapvcoadung'piansl{id} ) Returns Message: succossfuity AnalyticatController - GEI lapdanalystsi{sessonld} Returns ResearchController (/apUresearch) - GET /aodreseatchfstats — Returrrs AdminControjler (lapijadmln) Tho A&mnControlior must havo a ciass .iovol @PrcAuthonzoChasRoloCADt.1iM)") annotatJ011 GET iapvadmrcstats Rctums AptRespons.0<Strng» t.iess.a.»; 'A&ntn stats rctmvod' Dela. •System rs stable" Security implementation sjgrung abgonthm HS2CÅ3 Security utility c:assv Jwtutil (eom example demo so-cret ficid muq bc docaarce prvatc Save -ast Saved :
+
+
+==================== page_15_img_0_Im16.jpg ====================
+
+- JetQJtil uses for secret necton and @PostConstruct Inn mehhOd for key ruUeftzBboo Keys hrnacSh8Keyfor() J+fiJt1i mett•m generateToken(Smng uæmarne, Sting rob) Wt.-Et return a non ru" token Strog method- validateToken(Strng token, Oset)elaAs — return true token match(S UsorOctaes- - rrteffV)d- token) —-- Must return the ongnal siSect stÆfiQ SccuntyConfig must dodaro a @Bean method rwred socuntyFitorChan acccptnq illoSeamty pararneter and a @Bed'l method named passwordEncn1•r - SecurttyConrg CORS allow ell orvtns. - SecurgyConrg paths peonttAÆl(). aM others authenticated() - JwtRequestF Itter extends OncePerRequestFdter. Extracts Bearer token, vaJdates JYRUU, sons Excepcon Handling Package corn demo excepttoti central clos CAJbfLlExoepltonH80dtet 11 nvrst be @Rcs'.Contr00crAdvcci It must contzn a method nyned twv±RcsourzeNotFound fret accepts a ResourcgNotrcy.jndrxceptton tn must ago contan a mettR'd ramed handleExceø10n acc.eø{s en Ext-H.Axon HTTP SOO iNTfRNA! SCRvrR r RRCA ResourccNotFoundExccpt'on ex) 404 NOT OR Una RunyncExcopton nsnd!cRunnmcCxccptton rctums 420 44t tailed {aot3tJ'j• Save Last Saved :
+
+
+==================== page_16_img_0_Im17.jpg ====================
+
+Question 100% User Details : SRS Find in SRS... Course Details : 0 matches - AitEntmtMExæptnn -— returns 401 CNAUTHORIZEO Mossago• •Autnnbc&n failod• - WhodArgurnentNotVeixfExoepton — returns 400 BAD_REQÆST. E.xæpbon --- ox) roturns 500 Data Objects (OTOs) (booloan). mossaoo (Stnng), data (T) Gononc •mappor for at' AuthRequest (String), password (Stnng) Validaton cmail @Erna1j @NotBiank. AuthResponse heidb •d (1.009). token (Str Ing), ej'ibll (Stnng), tole (String) RegisterRequest r K,ic3t; rao (ill utility Classes Save ISt Saved :
+
+
+==================== page_17_img_0_Im18.jpg ====================
+
+Question 100% SRS Find in SRS... 0 matches Fields: ot-nail (Stnng), password (Stnng), fiAName (Stmg), role (User DomanRole). ema -passwd @NotBlank, totName @tOtBianK Classes - (corn d«nosecurityowtt-hll) API Endpoints URL I Amess I Response I -l POSI, Hfpvauthfreotstef I PUBLIC .1 I POST ! fapidauth'bgn I PUBLIC I i POST [ !apvsessions/start I I I i POSI [ !apvisessons'frdYreadngs I Authenticated I I I POST I I Authenticated I I GET I lapwsesstonsipatjent/{patmtld) I I I GET I /apVsossmss(LdYreadngs I Authenticated I I I PUT I I Sl EEPPAIIENT ADMIN I I I DELETE I I SLEEP_PATIENT ADMIN I I I POST I fapvcoachng 'plans I NCURO_COACH I I GET fepVcoachlng.'plancJpabenV(patentld) I Authenticated I PUT I NE-A 'RO COACH I I PATCH t 'apt Authenbcated I AptResponse001d> I i DELETE I NCURO_COACH / I I I Cf 1 | I Au!henlK+1ted I I GCT I fapyrcsoarch:sta'.s I Authcntjcatod I ApRosponsoq.1ap> I I I I At)LtlN t I Frontend Component Specifications Login .jsx - A/ -Irvejv Ulternelty dynamZQty Roquircmort% - la;v.rt fi Save Last Saved : mins ego
+
+
+==================== page_18_img_0_Im19.jpg ====================
+
+Question 100% SRS Find in SRS... 0 matches I DELETE I I SLEEP_PATIENT / ADMIN I I i POST I .@ylma.hng/p'ms I BELJRO_COACH I I I GET I I I PUT I I NEU _COACH I AplRespmse<Jnterven00nPIarp I f PATCH I I Authenbcated I I DELETE I NEURO_COACH 1 ADMIN I I I GET I I Authenbcated I I OCT taperesgarÜÜstats I Autwfrcatød I I 1 T t I ADMIN I I Frontend Component Specifications Login .Jsx - configures authenbcatjon explicitly vaijdatjng credential extr Internalb/ dynamzaliy. impiomontatjon Roqujremonts- - Input piacghoidef rnatdunq /evnatl/l Wilt) HTML lnøul type "email" Input placehoider matching 'password!! wth HTML •nput type "passvæ'fd". Sub-nrt button label "Logn- - On success dispatches seiCredenUals to Redux store wth user {d, email, role) and token. Perssts tokcn to bcatStorago setltomCtokcn'L ) and user to localStorage JSON stnngty( )) Navbarjsx Purposo Exposos natrvc structural constraints tracking authonzations conditionally modifying standard navvJ8t)0Yi netrvely seamlessly. Implcmontatjon Roqwrcmcnts- - seroanljc HI tat Save Last Saved : Check verify
+
+
+==================== page_19_img_0_Im20.jpg ====================
+
+E Question 100% SRS Find in SRS... 0 matches 'RO COACH role- Sessons, Plans, Rgadngs Inks VtSbiG. P PATIENT robe Sessions. Pians, Reedings Inks vs't)be .EfRCH_SCIENTIST role Sesslms, Readings, Research Hub finks b ADM]N role Sessons, Plans. Readings, Research Hub links nqout buttcyl clears and removeltemCuser')) and u' Jhes Redux bgout action d ErrorHandier-jsx - Pljrpose Global exæpton tx»uryiary tsolatjno runltme faliureq natively - Impiementaüon Requirements - React class ocxnøonent extending Re.;w.t 991Denv81StaleFjorn[ oor ond cu-nponentD'dCetd1 - raEback Ul must contain toxt matching 'wrongh rogox - Whan no error tenders tins props children NotficatjonStack.jsx - Pujoose notJttcejlK>Jls sorting payload e—rnents robust'y safc,iy - Its Lts',ens for custom 'notlfY events cn •.wndow vya useLayoutEffcct. - Auto-dismisses notificat»ons aftgr •400&ns timeout - Multtpce tender stntullejneously - rxporls standarorb9 nollty(mgssarp, type) tunc.tjon dispatchcnq CustcrnCventCno•ufyß { detent { "lessogy type } Ooma,r CRUO mcssagcs •interventcnPlan deictcd " - Pen crc3tcS "Intervf.nttonPt>f) u,odatgf " to save •Sesston ervged Piesse PlanFormosx Purme-,c structural conf 31.jra+.cn c.apturng Save Last Saved : Check Vettty
+
+
+==================== page_20_img_0_Im21.jpg ====================
+
+E Question 100% SRS Find in SRS... 0 matches A - modo: first fiekf atto-focused via useRgf (MTM'itfoas(). must be the tvst mut - Mcxid cdb saolUrtoVeM) on based nput via tseEffeci - Acoepts planld prQ tf paanld but rutsaOata s null, fetches planS«viæ form fields. - S&n« calls for new or p'mServtce for PtanLiatjsx Expoqs ntcrvention pian listings managng fctctung and fittcnng mcc.harorumcu Cynara' natwefy imp ;omcatatlon Roqwrcmcnb: - oetPians(pattentld) cn mount ve useEffect Re-fotchos vhan patmtld state changes - type-UnurnbHt- ARIA tcÅe) tor toles NEURO COACH role sees Add button. SLEEP_PATIENT roledoes not see button - COACH -F and buttons SLEEP PATIENT sees ard -Reject- buttons per row SessionListosx Purpos.c Orchosyatcs sloop sossjon managomont providing Ilfocvclo control tntedacos Implcrncr,tatlon Roqutrcmcnts SLEEP_PATIEW end SYSTE!VV AOLtiN •+ for rrp H Save Changes pushed to Git successfully! .1
+
+
+==================== page_21_img_0_Im22.jpg ====================
+
+Question 100% SRS Find in SRS... 0 matches Cu•resrvw sleepsessm croabon u.) - IrrvbmentBtJon Requiremene: - Create Patent ID input "Enter Patient ICY) and ID Input (placehoder "Enter IO"). - Edit mode: (hiy Dev•ce IO Input - Slimi button: "Create Session• (create) or "Update Sessionn (edrt). RoadingLjsUsx Purpose Dsphys bometoc data dtnr.ai sessions - Implementation Requtremenb. Sesson sebctor dropdown for sessjon Add Reading" buttw) enabled only when sesson RECORDING SLEEP_PATIENT and SYSTEM ADMIN buttons - COACH and RESEARCH_SCIENTIST see "Read-Onye label ReadingForrnJsx - Purpose Captures mornetnc sensor data Ior m.tjve sessions Implementation Requirernentsr - Sesson sebector filtered to RECORDING sessotus only: - Heart Rate Input (piacehotder "e.g. 003, Respratlon Rate input (placeholder "e g. 15"), Sp02 Input (placoholdor "o g. 98 5' With - SuWntt calls readtngServK',9 (jÆa) ResearchHubjsx - Purpose Renders aggregate populabonoevel analytical dashboard for Research Sctentjsts. 'Impjcmontaton Requircmonts' - KH Iota! *Sessions. Avg OudJtv Index {{vaiueF1 Ot)), Detected Rocharts P10Chart Wth catogoncs Excolznt, Good r arr Poor "Refresh Data" button to re fetch stats. Frontend Service Configurations (Axios API) Save Changes pushed to Git successfully! e
+
+
+==================== page_22_img_0_Im23.jpg ====================
+
+Question 100% apus User Details : SRS Find in SRS... Course Details : 0 matches - Configratm provider sol parurrhers røtrvey. - 11TOemgntat)on RequjremenÉ: - beset-JW • Request interceptor nec€ Bearer tokon from Redux store authtokcn- - Re»onse Interceptor unmaps ,A01R.onse envelope. sucæss 15 tue retums data, If false triggers error notification - On (01 error: Redux logout acton, shosas "Sesson expred Please logn agen nolf»catron, redirects to nogtn. authServJce.js - P'u•rposc• lianagos global session authentication Ilfocycio securem - Impkærnentatlon - Defau2 export objed With iogjn(cxedentjals) calls api credentials)- - regster(date) calls apt data) sessionService.js Purpose Dtrcdly mediates Axjos promw components mapping against session cndponts. - Impbementatjon Requirements - Default export objed With methods - — GCT - startSesston(patentld, devKAd) POST stopScssjon(scssjonld) -- POST - gelAnaiysts(sessnnid) — GCT - deleteSesston(Jd) DELETE Sessons'{td) dcvjccld) PUT plan Service is - Purpose Directly Anos coaching plan endpont> Implornorat&tjon Roqujrccnonts • Default export co;eet methods GCT .'coacrung friars-patontlpatnntld} createPlanR3Kif,coachld, pottent}d planName, tnstructJc•nSe'.i} POST 91ane9coac,hid -OApatlnntid-0Aplanh'ame-r: Witn :nsrnjctionSct as toxt plan Save ISt Saved :
+
+
+==================== page_23_img_0_Im24.jpg ====================
+
+E Question 100% SRS Find in SRS 0 matches - mrpose• (Yedty mediates Ams pr«ntse cornponens mappng awrst plan endponts. - trrvbmentatton RequtrunenÉ: - Defaun aport obted wth methods - getPlans(patEndd) — GET /coacturWplanstpaberW(patnntld) - getPlenBytd(d) GET 'coectungiplans/{xj} - createPlanRaMcoachbd, patjentjd, planName, nstuctjonSet) — POST wth nstnrtjonSet as text!p13ii1 body • updd4c Pian(d, planName, nsbucOonSet) ---- PUT tnstsuchor&Les texttplatn body updatcStatus0d, status) PATCH - dG'etePtan(ld) — DCLCTE reading Service Js - Purpose Dqredly mediates Axtos pguntse components mapping agatnst bornetnc reeding cndpotnts. - In-wiernerstation Requirements Onfaue cv,on obfoc-t With mothods I '()SI tsessunsqse-s-stonld}apejdsrjqs —- GET research Servicep Purpose- Ogectly medi3t'23 Axjvs components rneppjng Impk•tocrtteuon ertts Save -ast Saved :
+
+
+==================== page_24_img_0_Im25.jpg ====================
+
+E Question 100% SRS Find in SRS... 0 matches ryo - —- GET reseuchService.j9 - Purpose: Dredty mediates ,aooos endponts. - Irviementatjon Requiremenb: tse cornporEnB mapping agarbt research analytE5 - Dgfaut export objed wth methods. - get$tats() — GET Researchistats Frontend Store ConfiguraBons Toolkit) storehndax-js - 01 (hestrator global state slices jnherenuy - Implementation Requiremenb: Exports setupStore(prebadedState) funcoon returning a store wth oetState fundon Store state must contan auth, sessons, plans, readings slices. - Defauh oxport rs tho configured store. autßlice.js - Purposc• bMintans dornajn payload entitles socunng global sessson variab$es socuroty - Implementation Requirements. - Slioe name; •auth' - t:utjal State { user JSON parse(iocatStoraqo getlt9"lCuser')) il null, token jocalStorage get!temCtoken') 11 null, tsAuthentzated. "localStorage.getltem('tokenr) j. . sotCrodont•als action sots user, tokon, Muthonticatod=tnoo Porststs to localStorago - logout actK)0 tesols token—nutl Removes tiom localStorago - Exporls setCJHEnljals 109011t as named action session Slice ds - Pugøctse t&lna€les steep SHS.Slt)ti slate tor list tendenng Implomontatlon Roquiromonts• - Slice 'sessi(lris• stale { 'hsl [l } Acttcns, setSesnns. üddSe55ions updateSesslon. dele'.eSesenn. plan Slicejs PL'tpose Manages Intervention pon state for list tendenng Implcmcntatton Roqutrcmcntz, Slice neme • 'plans'. Indiat state. i', [J } Save Last Saved : 17 secs ago Check Verly
+
+
+==================== page_25_img_0_Im26.jpg ====================
+
+Question 100% SRS Find in SRS... 0 matches •Sloe name •sessons• state ("ust Mons SOtSc•.SMS, DOdSthSioti, i-VduteSf.yosjon, plan 91c•J• Purpo•M.3 Nitetvet11M punt le lot Ir.t jvndejtfjg inwarnontabon Roqujrom,ontg SIR-Ü name •piun•}. stutc t] ) sotPnne.. addPlan, dohtoPlan readingS0co.J• bjumutnc reudjng :ætutu tog Ir.t tundenng 2_t't10n Roqujrcmonts strite { jrst 11 Demo User Interface Save -ast Saved : 17 secs ago
+
+
+==================== page_26_img_0_Im27.jpg ====================
+
+;ave aved : ago s. S (now) Check Verify
+
+
+==================== page_27_img_0_Im28.jpg ====================
+
+Find in SRS... End of Documentation Check Verify O matches Final Submit
